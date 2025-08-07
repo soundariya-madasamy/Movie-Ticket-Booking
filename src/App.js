@@ -1,11 +1,12 @@
-import './App.css';
+
+import Header from "./common/Header/Header.tsx";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
+   <div>
+        <Header/>
+       
       
-      </header>
     </div>
   );
 }
