@@ -6,6 +6,15 @@ $border-color_1: #28a1c5;
 $border-color_2: #1d7792;
 $background:#075187;
 
+@import "~bootstrap/scss/bootstrap";
+
 .main-content {
     padding-top: 20px;
+}
+
+.content {
+margin-top: 7%;
+justify-content: center;
+align-items: center;
+background-color: #f5f5f5;
 }
